@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="爱芙朗 AFULON">
+<title>爱芙朗 AFULON</title>
+<defs>
+<radialGradient id="bg" cx="30%" cy="18%" r="90%"><stop offset="0" stop-color="#2b2014"/><stop offset=".55" stop-color="#120e0a"/><stop offset="1" stop-color="#070605"/></radialGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#fbf0dc"/><stop offset=".35" stop-color="#e9cfa9"/><stop offset=".68" stop-color="#c69c6e"/><stop offset="1" stop-color="#a3774c"/></linearGradient>
+<linearGradient id="gg2" x1="0" y1="0" x2="1" y2=".4"><stop offset="0" stop-color="#a3774c"/><stop offset=".45" stop-color="#f2dcbb"/><stop offset=".75" stop-color="#d7b187"/><stop offset="1" stop-color="#9c7046"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="124" height="124" rx="28" fill="url(#bg)"/><rect x="2.6" y="2.6" width="123.6" height="123.6" rx="27.4" fill="none" stroke="rgba(222,192,152,.42)" stroke-width="1.2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M62 22 C51 48 41 76 27.5 100.5" stroke="url(#gg)" stroke-width="3.9"/>
+ <path d="M62 21 C65.5 46 74.5 76 89 96.5 C92 100.5 96.5 101.5 102 96" stroke="url(#gg)" stroke-width="8.8"/>
+ <path d="M15 88.5 C32.5 77 46 84.5 61 77 C77 69 93 67.5 114 53" stroke="url(#gg2)" stroke-width="5.4"/>
+ <circle cx="62.1" cy="21.2" r="2.4" fill="#fbf0dc"/>
+</g>
+</svg>

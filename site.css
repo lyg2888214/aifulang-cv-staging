@@ -1,7 +1,7 @@
 /* 爱芙朗 · 知识库（设计送审稿） */
 :root{
-  --bg:#060505; --ink:#f3ebdb; --ink2:#cfc2ab; --muted:#ad9d85;
-  --gold:#c9a35c; --gold-hi:#f3d9a4; --line:rgba(201,163,92,.26); --line-soft:rgba(201,163,92,.12);
+  --bg:#080706; --ink:#f2ede6; --ink2:#d9cdbd; --muted:#a99a86;
+  --gold:#cba782; --gold-hi:#f8e4c1; --line:rgba(218,196,174,.16); --line-soft:rgba(218,196,174,.09);
   --display:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
   --latin:var(--display);
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -10,13 +10,13 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);font-weight:300;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-::selection{background:rgba(201,163,92,.34);color:#fff}
+::selection{background:rgba(203,167,130,.34);color:#fff}
 h1,h2,h3,p,ul{margin:0;padding:0}
 ul{list-style:none}
 .wrap{width:min(1120px,calc(100% - 48px));margin:0 auto}
 
 /* header */
-.site-head{position:sticky;top:0;z-index:50;background:rgba(6,5,5,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line-soft)}
+.site-head{position:sticky;top:0;z-index:50;background:rgba(8,7,6,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line-soft)}
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:70px}
 .brand{display:flex;align-items:baseline;gap:10px}
 .brand b{font-weight:400;font-size:19px;letter-spacing:.22em;color:var(--gold-hi)}
@@ -29,7 +29,7 @@ ul{list-style:none}
 .draft{font-size:10px;letter-spacing:.22em;color:var(--gold);border:1px solid var(--line);padding:4px 11px;border-radius:999px;white-space:nowrap}
 
 /* hub hero */
-.col-hero{padding:84px 0 46px;border-bottom:1px solid var(--line-soft);background:radial-gradient(ellipse 70% 90% at 85% 0%,rgba(201,163,92,.10),transparent 60%)}
+.col-hero{padding:84px 0 46px;border-bottom:1px solid var(--line-soft);background:radial-gradient(ellipse 70% 90% at 85% 0%,rgba(203,167,130,.10),transparent 60%)}
 .eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.36em;color:var(--gold)}
 .eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .col-hero h1{font-weight:400;font-size:clamp(38px,5vw,64px);letter-spacing:.14em;line-height:1.3;margin:22px 0 6px;color:var(--ink)}
@@ -42,7 +42,7 @@ ul{list-style:none}
 .cats{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 8px}
 .cats button{background:none;border:1px solid var(--line-soft);color:var(--muted);font:inherit;font-size:12.5px;letter-spacing:.14em;padding:8px 18px;border-radius:999px;cursor:pointer;transition:color .3s,border-color .3s,background .3s}
 .cats button:hover{color:var(--gold-hi);border-color:var(--line)}
-.cats button.on{color:#1a140b;background:var(--gold);border-color:var(--gold);font-weight:500}
+.cats button.on{color:#0e0b08;background:var(--gold);border-color:var(--gold);font-weight:500}
 
 /* cards */
 .cards{margin-top:28px;border-top:1px solid var(--line)}
@@ -71,13 +71,13 @@ ul{list-style:none}
 .art h1{font-weight:400;font-size:clamp(29px,3.8vw,44px);line-height:1.42;letter-spacing:.03em;margin:18px 0 12px;color:var(--ink)}
 .art-head .sub{color:var(--ink2);font-size:14.5px;line-height:1.95;letter-spacing:.03em}
 .art-head .terms{margin-top:12px;padding-top:12px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted);line-height:1.9}
-.lead-box{margin:8px 0 12px;padding:21px 26px;border-left:1px solid var(--gold);background:linear-gradient(90deg,rgba(201,163,92,.1),rgba(201,163,92,0))}
+.lead-box{margin:8px 0 12px;padding:21px 26px;border-left:1px solid var(--gold);background:linear-gradient(90deg,rgba(203,167,130,.1),rgba(203,167,130,0))}
 .lead-box b{display:block;font-weight:400;font-size:11px;letter-spacing:.32em;color:var(--gold);margin-bottom:8px}
 .lead-box p{margin:0;font-size:clamp(16px,1.4vw,18px);line-height:1.95;letter-spacing:.04em;color:var(--gold-hi)}
 .art-body section{padding:6px 0 2px}
 .art-body h2{font-weight:400;font-size:clamp(18px,1.6vw,22px);letter-spacing:.04em;line-height:1.6;margin:36px 0 8px;color:var(--ink);padding-left:15px;border-left:2px solid var(--gold)}
 .art-body p{font-size:15px;line-height:2.12;color:var(--ink2);letter-spacing:.03em;margin:10px 0}
-.keep{margin:38px 0 8px;padding:22px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line-soft);background:rgba(201,163,92,.045)}
+.keep{margin:38px 0 8px;padding:22px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line-soft);background:rgba(203,167,130,.045)}
 .keep b{display:block;font-weight:400;font-size:11px;letter-spacing:.32em;color:var(--gold);margin-bottom:7px}
 .keep p{margin:0;color:var(--gold-hi);font-size:15.5px;line-height:2}
 .tail{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:42px}
@@ -89,7 +89,7 @@ ul{list-style:none}
 .tail li a span{color:var(--gold);font-size:10.5px;letter-spacing:.12em;flex:0 0 auto;white-space:nowrap}
 .backhub{margin-top:36px}
 .backhub a,.backfaq a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:10px 24px;font-size:12px;letter-spacing:.16em;color:var(--gold-hi);transition:background .35s,border-color .35s}
-.backhub a:hover,.backfaq a:hover{background:rgba(201,163,92,.08);border-color:var(--gold)}
+.backhub a:hover,.backfaq a:hover{background:rgba(203,167,130,.08);border-color:var(--gold)}
 .backfaq{margin-top:40px}
 .note{margin-top:34px;padding-top:18px;border-top:1px solid var(--line-soft);font-size:12px;line-height:2;color:var(--muted);letter-spacing:.05em}
 .note a{color:var(--gold);border-bottom:1px solid var(--line-soft)}
@@ -130,7 +130,7 @@ ul{list-style:none}
 .faq .a .readmore{margin-top:12px;font-size:13px;letter-spacing:.03em}
 .faq .a .readmore a{color:var(--gold);border-bottom:1px solid var(--line-soft);padding-bottom:2px;transition:color .3s,border-color .3s}
 .faq .a .readmore a:hover{color:var(--gold-hi);border-color:var(--gold)}
-@keyframes qflash{0%{background:rgba(201,163,92,.16)}100%{background:transparent}}
+@keyframes qflash{0%{background:rgba(203,167,130,.16)}100%{background:transparent}}
 .kb-articles{margin-top:66px;padding-top:40px;border-top:1px solid var(--line)}
 .kb-sec-head h2{font-weight:400;font-size:clamp(23px,2.3vw,32px);letter-spacing:.08em;line-height:1.45;color:var(--ink);margin:14px 0 8px}
 .kb-sec-head p{color:var(--ink2);font-size:14px;line-height:1.95}
@@ -241,8 +241,8 @@ ul{list-style:none}
 }
 .art-body p>a{font-size:inherit}
 .head-nav a,.crumb a,.site-foot a{color:var(--reading-link);font-weight:400}
-.note,.fine,.safety-callout{padding:13px 15px;border-left:2px solid #c9a35c;background:#211b12;color:var(--reading-note);font-size:14px;font-weight:400;letter-spacing:.015em;line-height:1.85}
-.faq #q18 .a,.faq #q23 .a,.faq #q38 .a,.art-body .safety-callout{color:var(--reading-note);background:#211b12;border-left:2px solid #c9a35c;padding:12px 14px;font-weight:500}
+.note,.fine,.safety-callout{padding:13px 15px;border-left:2px solid #cba782;background:#161311;color:var(--reading-note);font-size:14px;font-weight:400;letter-spacing:.015em;line-height:1.85}
+.faq #q18 .a,.faq #q23 .a,.faq #q38 .a,.art-body .safety-callout{color:var(--reading-note);background:#161311;border-left:2px solid #cba782;padding:12px 14px;font-weight:500}
 .faq #q18[open] .a,.faq #q23[open] .a,.faq #q38[open] .a{margin-bottom:14px}
 @media(max-width:480px){.note,.fine{padding-inline:12px}}
 
@@ -333,7 +333,7 @@ ul{list-style:none}
 .brand-notice .story-return{margin-top:24px;text-decoration:none;justify-self:start;align-self:end;color:var(--ink2);font-size:14px;border:0}
 html:has(.scan-dialog[open]){overflow:hidden}
 .scan-dialog{width:100%;max-width:100%;height:100%;max-height:100%;margin:0;padding:0;border:none;background:rgba(12,10,8,.97);color:var(--ink)}
-.scan-dialog::backdrop{background:#060505da}
+.scan-dialog::backdrop{background:#080706da}
 .scan-dialog[open]{display:flex;flex-direction:column}
 .scan-toolbar{flex-shrink:0;display:flex;align-items:center;gap:10px;padding:calc(7px + env(safe-area-inset-top)) max(14px,4vw) 7px;border-bottom:1px solid var(--line);font-size:15px}
 .scan-toolbar>span{margin-right:auto}
@@ -373,3 +373,14 @@ html:has(.scan-dialog[open]){overflow:hidden}
 @media(max-width:370px){
   .head-nav{font-size:12px;gap:10px;letter-spacing:0}
 }
+
+/* ---------- 品牌字标（爱芙朗 AFULON · 香槟烫金横标） ---------- */
+.brand.brand-logo{display:inline-flex;flex-direction:row!important;align-items:center;gap:0;min-height:44px;white-space:nowrap;line-height:1}
+.brand.brand-logo img{display:block;height:32px;width:auto}
+@media (max-width:760px){.brand.brand-logo img{height:26px}}
+.site-foot .brand.brand-logo img{height:28px}
+/* 知识库/文章头部：右下角机刻细波纹，呼应包装天盖 */
+.col-hero{position:relative;overflow:hidden}
+.col-hero::after{content:"";position:absolute;right:-40px;bottom:-30px;width:min(620px,72vw);height:min(240px,40vw);pointer-events:none;
+  background:url("assets/brand/ripple-lines.svg") no-repeat right bottom/contain;opacity:.8}
+.col-hero > .wrap{position:relative;z-index:1}
