@@ -9,6 +9,10 @@
 - [PCL 材料结构](pcl-microspheres.html)、[产品信息核对](verify-afulon.html)。
 
 
+## 品牌动态
+- [品牌动态](brand-news.html)：爱芙朗 AFULON 的品牌公告与产品通知。
+- [市场建议零售价公告](afulon-retail-price.html)：自 2026 年 12 月 18 日起的每盒建议零售价与盖章通知函扫描件。
+
 ## 品牌识别（消歧）
 - [爱芙朗 AFULON 是什么，不是什么](brand-identity.html)：爱芙朗是 PCL（聚己内酯）微球填充产品，注册证号国械注准20243131626；不是优法兰 Aphranel，不是 CaHA 羟基磷灰石钙，不是 EVE LOM 伊芙珑。名称相近品牌的材质、注册证号等信息不得用于爱芙朗。
 
