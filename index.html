@@ -215,9 +215,11 @@ main,footer{position:relative;z-index:1}
 .hero-copy{position:relative;max-width:56%}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.24em;color:var(--gold-soft)}
 .hero-eyebrow::before{content:"";width:32px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
-.hero h1{margin-top:22px;font-weight:400;font-size:clamp(44px,5.1vw,76px);line-height:1.18;letter-spacing:.04em;color:var(--ink);text-shadow:0 4px 36px rgba(8,7,6,.6)}
+.hero h1{margin-top:22px;font-weight:400;font-size:clamp(44px,5.1vw,76px);line-height:1.18;letter-spacing:.04em;color:#ecd3ad;
+  background:linear-gradient(112deg,#fbf0dc 0%,#eed6b2 26%,#d3ab84 52%,#c9a077 70%,#ecd5b4 100%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;padding-bottom:.06em}
 .hero h1 span{display:block}
-.hero h1 em{font-style:normal;background:linear-gradient(118deg,#f8e4c1 0%,#cba782 58%,#e6cfb6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;color:inherit}
 .hero-sub{margin-top:18px;font-size:clamp(16px,1.35vw,19px);letter-spacing:.14em;color:var(--gold)}
 .hero-rule{width:76px;height:1px;margin:26px 0 20px;background:linear-gradient(90deg,var(--gold),rgba(203,167,130,.06))}
 .hero-lead{max-width:30em;font-size:17px;line-height:1.9;color:var(--ink2)}
@@ -227,20 +229,23 @@ main,footer{position:relative;z-index:1}
 .scroll-hint{position:absolute;left:var(--gutter);bottom:26px;z-index:2;display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.28em;color:var(--muted);pointer-events:none}
 .scroll-hint::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
 
-/* ============ 01 产品（认识爱芙朗） ============ */
+/* ============ 01 产品（认识爱芙朗）：丝绸珍珠礼盒图 + 产品事实 ============ */
 .product{padding-top:clamp(40px,4.6vw,60px)}
-.sec-head{max-width:760px}
-.pack-stage{position:relative;margin-top:clamp(32px,4.4vw,52px);display:flex;justify-content:center}
-.pack-stage img{position:relative;width:min(1180px,100%);height:auto}
-.pack-glow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1080px,96%);height:78%;pointer-events:none;
-  background:radial-gradient(closest-side,rgba(203,167,130,.20),rgba(203,167,130,.06) 52%,transparent 78%);filter:blur(8px)}
-.pack-cap{margin-top:14px;text-align:center;font-size:12.5px;letter-spacing:.2em;color:var(--muted)}
-.product-meta{margin-top:clamp(32px,4vw,48px);display:flex;align-items:flex-end;justify-content:space-between;gap:32px 48px;flex-wrap:wrap}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(20px,3vw,44px);flex:1 1 640px;max-width:900px}
-.facts>div{border-top:1px solid var(--line);padding-top:16px}
-.facts dt{font-size:12px;letter-spacing:.16em;color:var(--muted)}
-.facts dd{margin-top:8px;font-size:16px;line-height:1.65;letter-spacing:.03em;color:var(--ink)}
-.meta-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex:0 0 auto}
+.product-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,5vw,72px);align-items:center}
+.still-fig{position:relative}
+.still-fig .frame{position:relative;overflow:hidden;border:1px solid var(--line-soft);border-radius:12px;background:#070606}
+.still-fig img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform 1.6s var(--ease)}
+.still-fig .frame::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,7,6,.2) 0%,transparent 10%,transparent 84%,rgba(8,7,6,.42) 100%),radial-gradient(125% 95% at 50% 42%,transparent 62%,rgba(8,7,6,.36) 100%)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.still-fig:hover img{transform:scale(1.035)}}
+.still-fig figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-top:14px;font-size:12px;letter-spacing:.16em;line-height:1.7;color:var(--muted)}
+.product-copy .title{margin-top:16px}
+.product-copy .lede{margin-top:18px}
+.facts.v{margin-top:clamp(24px,3vw,36px);display:grid;grid-template-columns:1fr;gap:0}
+.facts.v>div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:16px;align-items:baseline;border-top:1px solid var(--line-soft);padding:13px 0}
+.facts.v>div:last-child{border-bottom:1px solid var(--line-soft)}
+.facts.v dt{font-size:12.5px;letter-spacing:.12em;color:var(--muted)}
+.facts.v dd{margin-top:0;font-size:16px;line-height:1.7;letter-spacing:.03em;color:var(--ink)}
+.meta-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:clamp(18px,2vw,26px)}
 
 /* ============ 宣言 ============ */
 .manifesto{padding-top:clamp(52px,6vw,84px)}
@@ -404,6 +409,7 @@ main,footer{position:relative;z-index:1}
   .hero-lead{margin-top:0}
   .hero-cta{margin-top:26px;justify-content:center}
   .hero-en,.scroll-hint,.hero-lead .d-br{display:none}
+  .product-grid{grid-template-columns:1fr;gap:26px}
 }
 @media (max-width:640px){
   :root{--pad:40px}
@@ -428,10 +434,9 @@ main,footer{position:relative;z-index:1}
   .glyph{font-size:46px}
   .chapter h3{font-size:20px;margin-top:12px}
   .chapter p{font-size:16px}
-  .facts{grid-template-columns:1fr;gap:14px}
-  .facts dd{font-size:15.5px}
-  .product-meta{margin-top:28px}
-  .pack-cap{font-size:11.5px;letter-spacing:.14em}
+  .facts.v>div{grid-template-columns:100px minmax(0,1fr);gap:12px;padding:12px 0}
+  .facts.v dd{font-size:15.5px}
+  .still-fig figcaption{font-size:11px;letter-spacing:.12em}
   .faq .a{padding-right:8px}
   .moments-grid{grid-template-columns:1fr;gap:26px}
   .gallery-grid{grid-template-columns:1fr}
@@ -511,30 +516,31 @@ main,footer{position:relative;z-index:1}
     <div class="scroll-hint reveal" style="--d:700ms" aria-hidden="true">向下</div>
   </section>
 
-    <!-- 01 认识爱芙朗：真实包装 + 产品事实 -->
+    <!-- 01 认识爱芙朗：沿用上一版「金色丝绸 + 珍珠」礼盒静物图 + 产品事实（左右两栏） -->
   <section class="section product" id="product">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <div class="eyebrow"><span class="no">01</span>爱芙朗 AFULON</div>
-        <h2 class="title">精致，细到一颗微球。</h2>
-        <p class="lede">细小的聚己内酯（PCL）微球，分散在凝胶里。PCL 能随时间逐步降解。</p>
-      </header>
-
-      <figure class="pack-stage reveal" style="--d:120ms">
-        <div class="pack-glow" aria-hidden="true"></div>
-        <img src="assets/brand/afulon-pack-duo.jpg" width="1600" height="766" alt="爱芙朗 AFULON 礼盒：打开的内托与合盖的天盖，黑金配色、香槟金波浪边与烫金烫印字标">
-      </figure>
-      <p class="pack-cap reveal">爱芙朗 AFULON 礼盒外观　·　Ⅰ型　0.5 mL/支</p>
-
-      <div class="product-meta" id="materials">
-        <dl class="facts reveal">
-          <div><dt>产品通用名</dt><dd>注射用聚己内酯微球面部填充剂</dd></div>
-          <div><dt>型号规格</dt><dd>Ⅰ型 · 0.5 mL/支</dd></div>
-          <div><dt>管理类别</dt><dd>Ⅲ 类医疗器械</dd></div>
-        </dl>
-        <div class="meta-links reveal" style="--d:120ms">
-          <a class="story-link" href="pcl-microspheres.html">细看 PCL 微球 <span aria-hidden="true">→</span></a>
-          <a class="story-link" href="#product-info">产品资料与适用范围 <span aria-hidden="true">↓</span></a>
+      <div class="product-grid">
+        <figure class="still-fig reveal" style="--d:100ms">
+          <div class="frame">
+            <div class="gift-scene">
+              <img src="assets/brand/afulon-pack-silk.jpg" width="1280" height="1280" alt="爱芙朗 AFULON 礼盒静物：香槟金波纹礼盒与黑色内托，周围是金色薄纱、珍珠与金粉" loading="lazy">
+            </div>
+          </div>
+          <figcaption><span>爱芙朗 AFULON 礼盒外观</span><span>Ⅰ型 · 0.5 mL/支</span></figcaption>
+        </figure>
+        <div class="product-copy" id="materials">
+          <div class="eyebrow reveal"><span class="no">01</span>爱芙朗 AFULON</div>
+          <h2 class="title reveal" style="--d:60ms">精致，细到一颗微球。</h2>
+          <p class="lede reveal" style="--d:120ms">细小的聚己内酯（PCL）微球，分散在凝胶里。PCL 能随时间逐步降解。</p>
+          <dl class="facts v reveal" style="--d:180ms">
+            <div><dt>产品通用名</dt><dd>注射用聚己内酯微球面部填充剂</dd></div>
+            <div><dt>型号规格</dt><dd>Ⅰ型 · 0.5 mL/支</dd></div>
+            <div><dt>管理类别</dt><dd>Ⅲ 类医疗器械</dd></div>
+          </dl>
+          <div class="meta-links reveal" style="--d:240ms">
+            <a class="story-link" href="pcl-microspheres.html">细看 PCL 微球 <span aria-hidden="true">→</span></a>
+            <a class="story-link" href="#product-info">产品资料与适用范围 <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
       </div>
     </div>
